@@ -3,9 +3,13 @@ DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレ
 自分でAIを作って、自分のAIと対戦したり、他のAIと対戦させることができます。  
 現在はコンソール上で動作確認ができており、#32にてJavaFXのUIを実装中です。
 
-## 実行ファイル
-[コンソール版　DiamondGameOnConsole.jar(120KB)](https://github.com/yone6379/DiamondGame/blob/master/DiamondGame/DiamondGameOnConsole.jar?raw=true)  
-必要環境：[JRE](https://java.com/ja/download/)がインストールされていること, PATHにJre/binが追加されていること
+## ダウンロード
+### コンソール版
+**実行ファイル**  
+[DiamondGameOnConsole.jar(120KB)](https://github.com/yone6379/DiamondGame/blob/master/DiamondGame/DiamondGameOnConsole.jar?raw=true)  
+**必要環境**  
+* [JRE](https://java.com/ja/download/)がインストールされていること
+* PATHにJre/binが追加されていること([参考:JavaDrive](http://www.javadrive.jp/install/jdk/index4.html))
 
 ## 目次
 * [ルールについて](#%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
