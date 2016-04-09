@@ -32,7 +32,7 @@ DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレ
 ### 手順
 1. ダウンロードからDiamondGameOnConsole.jarをダウンロードします
 2. ダウンロードしたフォルダでコンソールを開きます（WindowsならShift＋右クリック -> コマンドウィンドウをここで開く）
-3. java -jar DiamondGameOnConsole.jar とコンソールに入力し、ゲームを起動します
+3. `java -jar DiamondGameOnConsole.jar`とコンソールに入力し、ゲームを起動します
 4. ゲームの設定を聞かれるので、指示に従って入力してください
 5. ゲーム開始: と表示されたら1を入力することでゲームが始まります
 
