@@ -4,7 +4,7 @@ DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレ
 現在はコンソール上で動作確認ができており、#32にてJavaFXのUIを実装中です。
 
 ## 実行ファイル
-[コンソール版　DiamondGameOnConsole.jar(120KB)](https://github.com/yone6379/DiamondGame/blob/master/DiamondGame/DiamondGameOnConsole.jar?raw=true)
+[コンソール版　DiamondGameOnConsole.jar(120KB)](https://github.com/yone6379/DiamondGame/blob/master/DiamondGame/DiamondGameOnConsole.jar?raw=true)  
 必要環境：[JRE](https://java.com/ja/download/)がインストールされていること, PATHにJre/binが追加されていること
 
 ## 目次
