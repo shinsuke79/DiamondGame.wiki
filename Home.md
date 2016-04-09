@@ -10,4 +10,4 @@ DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレ
 * AIの作り方
 
 ## ルールについて
-![ルール概要](https://drive.google.com/file/d/0B_SXhfgMuhAEQ3dKWWRielhFVEE/view?usp=sharing)
+![ルール概要](wiki/slide1.PNG)
