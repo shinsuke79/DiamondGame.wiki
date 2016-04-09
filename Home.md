@@ -1,1 +1,4 @@
-Welcome to the DiamondGame wiki!
+# DiamondGameについて
+DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレータです。  
+自分でAIを作って、自分のAIと対戦したり、他のAIと対戦させることができます。  
+現在はコンソール上で動作確認ができており、#32でJavaFXのUIを実装中です。
