@@ -37,7 +37,7 @@ DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレ
 5. ゲーム開始: と表示されたら1を入力することでゲームが始まります
 
 ### 実行の例
-    C:\Users\0000140105\Desktop>java -jar DiamondGameOnConsole.jar
+    C:\Users\XXXX\Desktop>java -jar DiamondGameOnConsole.jar
     1:ゲーム開始
     >1
     ゲーム開始
