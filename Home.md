@@ -6,7 +6,8 @@ DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレ
 ## ダウンロード
 ### コンソール版
 **実行ファイル**  
-[DiamondGameOnConsole.jar(120KB)](https://github.com/yone6379/DiamondGame/blob/master/DiamondGame/DiamondGameOnConsole.jar?raw=true)  
+[DiamondGameOnConsole.jar(120KB)](https://github.com/yone6379/DiamondGame/blob/master/DiamondGame/DiamondGameOnConsole.jar?raw=true)
+
 **必要環境**  
 * [JRE](https://java.com/ja/download/)がインストールされていること
 * PATHにJre/binが追加されていること([参考:JavaDrive](http://www.javadrive.jp/install/jdk/index4.html))
