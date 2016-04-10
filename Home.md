@@ -68,7 +68,7 @@ DiamondGameはボードゲーム「ダイアモンドゲーム」のシミュレ
 
 ## AIの作り方
 詳細はソフトウェアリファレンスを参照してください。
-本当にシンプルなAIを以下に示します。
+本当にシンプルなAIを以下に示します。  
 	public class SampleUser extends User {
 	
 		public SampleUser(UserInfo userInfo) {
